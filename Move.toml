@@ -1,0 +1,6 @@
+[package]
+name = "agentforge"
+edition = "2024"
+
+[addresses]
+agentforge = "0x0"
